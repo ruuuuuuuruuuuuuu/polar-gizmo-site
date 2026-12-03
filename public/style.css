@@ -436,7 +436,7 @@ width: 36%;
   margin: 0 0 15px;
 }
 .lp-text + .lp-title {
-  margin: 25px 0 0 !important;
+  margin: 25px 0 15px !important;
 }
 @media (max-width: 700px) {
 .lp-copy {
