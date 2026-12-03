@@ -13,10 +13,10 @@
 "背面マグネットによる壁貼り、内臓スタンドによる立て置きによる設置"
 ],
 "colors":[
-{"name":"ホワイト","hex":"#f4f4f0","img":"images/items/picpak-wh01.jpg","desc":"▶漂白された白ではなく生成やアイボリーに近いホワイト","link":""},
-{"name":"ブラック","hex":"#222222","img":"images/items/picpak-bk01.jpg","desc":"▶一番人気とウワサのシックなブラック","link":""},
-{"name":"レッド","hex":"#c8102e","img":"images/items/picpak-rd01.jpg","desc":"▶やや明るめでポップなイメージのレッド","link":""},
-{"name":"ブルー","hex":"#2f6fb5","img":"images/items/picpak-bl01.jpg","desc":"▶少し暗めで青緑にも見えなくないブルー","link":""}
+{"name":"ホワイト","hex":"#f4f4f0","img":"images/items/picpak-wh01.jpg","desc":"▶ 漂白された白ではなく生成やアイボリーに近いホワイト","link":""},
+{"name":"ブラック","hex":"#222222","img":"images/items/picpak-bk01.jpg","desc":"▶ 一番人気とウワサのシックなブラック","link":""},
+{"name":"レッド","hex":"#c8102e","img":"images/items/picpak-rd01.jpg","desc":"▶ やや明るめでポップなイメージのレッド","link":""},
+{"name":"ブルー","hex":"#2f6fb5","img":"images/items/picpak-bl01.jpg","desc":"▶ 少し暗めで青緑にも見えなくないブルー","link":""}
 ]
 },
 {
