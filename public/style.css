@@ -121,7 +121,7 @@ padding-bottom: .3em;
 }
 h2 {
   display: block;
-  ont-weight: 900;
+  font-weight: 900;
 }
 h2 .h2-img {
   display: block;
@@ -384,7 +384,8 @@ width: 36%;
 }
 .lp-title {
   margin: 0 0 15px;
-  ont-weight: 900;
+  font-size: 24px;
+  font-weight: 900;
 }
 .lp-text {
   margin: 0 0 15px;
