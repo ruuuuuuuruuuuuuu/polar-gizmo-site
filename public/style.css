@@ -371,3 +371,19 @@ width: 36%;
   margin: 0 auto;
   padding: 0 0 20px;
 }
+
+/*-item lp-*/
+.lp-block {
+  margin: 0 0 30px;
+}
+.lp img {
+  display: block;
+  width: 100%;
+  margin: 0 0 20px;
+}
+.lp-title {
+  margin: 0 0 15px;
+}
+.lp-text {
+  margin: 0 0 15px;
+}
