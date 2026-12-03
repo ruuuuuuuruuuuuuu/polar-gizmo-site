@@ -388,6 +388,7 @@ width: 36%;
 }
 .specs li {
   display: block;
+  padding: 5px;
   border-right: 1px solid #ccc;
   border-bottom: 1px solid #ccc;
   font-size: 90%;
