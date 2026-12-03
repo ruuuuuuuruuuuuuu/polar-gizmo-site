@@ -376,7 +376,7 @@ width: 36%;
 /*-item lp-*/
 .lp-copy {
   margin: 0 0 15px;
-  font-size: 150%;
+  font-size: 300%;
   color: var(--g1);
   text-align: center;
 }
