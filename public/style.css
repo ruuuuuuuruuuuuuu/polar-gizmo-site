@@ -400,10 +400,9 @@ width: 36%;
   background: #fff;
 }
 .lp-copy {
-  margin: 0 0 15px;
-  font-size: 300%;
+  font-size: 460%;
   color: var(--g1);
-  text-align: center;
+  line-height: 1.2;
 }
 .color-desc {
   margin: 0 0 15px;
