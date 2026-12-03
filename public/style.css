@@ -381,6 +381,26 @@ width: 36%;
 }
 
 /*-item lp-*/
+.specs {
+  display: grid;
+  grid-template-columns: 30% 1fr; 
+  gap: 0;
+  border-top: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+}
+.specs li {
+  box-sizing: border-box;
+}
+.specs li:nth-child(odd) {
+  background: #eee;
+  border-right: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+.specs li:nth-child(even) {
+  background: #fff;
+  border-right: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
 .lp-copy {
   margin: 0 0 15px;
   font-size: 300%;
