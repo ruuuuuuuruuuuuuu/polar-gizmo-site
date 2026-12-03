@@ -395,3 +395,6 @@ width: 36%;
 .lp-text {
   margin: 0 0 15px;
 }
+.lp-text + .lp-title {
+  margin: 0 0 25px !important;
+}
