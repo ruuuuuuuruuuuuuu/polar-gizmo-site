@@ -376,8 +376,8 @@ width: 36%;
 /*-item lp-*/
 .color-desc {
   margin: 0 0 15px;
-  font-size: 80%;
-  color: var(--g2);
+  font-size: 90%;
+  color: var(--g1);
 }
 .lp-block {
   margin: 0 0 40px;
