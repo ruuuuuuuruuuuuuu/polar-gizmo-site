@@ -19,7 +19,7 @@
   "USBタイプC"
 ],
 "colors":[
-{"name":"ホワイト","hex":"#ece8e5","img":"images/items/picpak-wh01.jpg","desc":"▶ 漂白された白ではなく生成やアイボリーに近いホワイト","link":""},
+{"name":"ホワイト","hex":"#ece8e5","img":"images/items/picpak-wh01.jpg","desc":"▶ 漂白された白ではなく生成やアイボリーに近いホワイト","link":"https://buy.stripe.com/8x24gyfAN7J88tI8EkgA801"},
 {"name":"ブラック","hex":"#222222","img":"images/items/picpak-bk01.jpg","desc":"▶ 一番人気とウワサのシックなブラック","link":""},
 {"name":"レッド","hex":"#e63c3d","img":"images/items/picpak-rd01.jpg","desc":"▶ やや明るめでポップなイメージのレッド","link":""},
 {"name":"ブルー","hex":"#39919d","img":"images/items/picpak-bl01.jpg","desc":"▶ 少し暗めで青緑にも見えなくないブルー","link":""}
