@@ -19,10 +19,34 @@
   "USBタイプC"
 ],
 "colors":[
-{"name":"ホワイト","hex":"#ece8e5","img":"images/items/picpak-wh01.jpg","desc":"▶ 漂白された白ではなく生成やアイボリーに近いホワイト","link":"https://buy.stripe.com/8x24gyfAN7J88tI8EkgA801"},
-{"name":"ブラック","hex":"#222222","img":"images/items/picpak-bk01.jpg","desc":"▶ 一番人気とウワサのシックなブラック","link":"https://buy.stripe.com/3cI00i1JX1kKh0ecUAgA802"},
-{"name":"レッド","hex":"#e63c3d","img":"images/items/picpak-rd01.jpg","desc":"▶ やや明るめでポップなイメージのレッド","link":"https://buy.stripe.com/5kQ00i9cpbZoeS68EkgA803"},
-{"name":"ブルー","hex":"#39919d","img":"images/items/picpak-bl01.jpg","desc":"▶ 少し暗めで青緑にも見えなくないブルー","link":"https://buy.stripe.com/9B6fZgcoB6F4h0e5s8gA804"}
+{
+  "name":"ホワイト",
+  "hex":"#ece8e5",
+  "img":"images/items/picpak-wh01.jpg",
+  "desc":"▶ 漂白された白ではなく生成やアイボリーに近いホワイト",
+  "link":"https://buy.stripe.com/8x24gyfAN7J88tI8EkgA801"
+},
+{
+  "name":"ブラック",
+  "hex":"#222222",
+  "img":"images/items/picpak-bk01.jpg",
+  "desc":"▶ 一番人気とウワサのシックなブラック",
+  "link":"https://buy.stripe.com/3cI00i1JX1kKh0ecUAgA802"
+},
+{
+  "name":"レッド",
+  "hex":"#e63c3d",
+  "img":"images/items/picpak-rd01.jpg",
+  "desc":"▶ やや明るめでポップなイメージのレッド",
+  "link":"https://buy.stripe.com/5kQ00i9cpbZoeS68EkgA803"
+},
+{
+  "name":"ブルー",
+  "hex":"#39919d",
+  "img":"images/items/picpak-bl01.jpg",
+  "desc":"▶ 少し暗めで青緑にも見えなくないブルー",
+  "link":"https://buy.stripe.com/9B6fZgcoB6F4h0e5s8gA804"
+}
 ]
 },
 {
@@ -34,13 +58,55 @@
 "大人気のKodak harmeraとCLOTのコラボモデル"
 ],
 "colors":[
-{"name":"ピンク","hex":"#f4a7c0","img":"images/item-charmeraxclot.jpg","link":""},
-{"name":"レッド","hex":"#c8102e","img":"","link":""},
-{"name":"ウッド","hex":"#b98a5a","img":"","link":""},
-{"name":"シルバー","hex":"#c0c4c8","img":"","link":""},
-{"name":"イエロー","hex":"#f2cc3a","img":"","link":""},
-{"name":"ブラック","hex":"#222222","img":"","link":""},
-{"name":"グリーン","hex":"#2f8f5b","img":"","link":""}
+{
+  "name":"ピンク",
+  "hex":"#f4a7c0",
+  "img":"images/item-charmeraxclot.jpg",
+  "desc":"▶ ",
+  "link":""
+},
+{
+  "name":"レッド",
+  "hex":"#c8102e",
+  "img":"",
+  "desc":"▶ ",
+  "link":""
+},
+{
+  "name":"ウッド",
+  "hex":"#b98a5a",
+  "img":"",
+  "desc":"▶ ",
+  "link":""
+},
+{
+  "name":"シルバー",
+  "hex":"#c0c4c8",
+  "img":"",
+  "desc":"▶ ",
+  "link":""
+},
+{
+  "name":"イエロー",
+  "hex":"#f2cc3a",
+  "img":"",
+  "desc":"▶ ",
+  "link":""
+},
+{
+  "name":"ブラック",
+  "hex":"#222222",
+  "img":"",
+  "desc":"▶ ",
+  "link":""
+},
+{
+  "name":"グリーン",
+  "hex":"#2f8f5b",
+  "img":"",
+  "desc":"▶ ",
+  "link":""
+}
 ]
 }
 ]
