@@ -81,7 +81,7 @@ ${imgs.length ? '<meta property="og:image" content="' + esc(imgs[0]) + '">' : ''
 <section class="prod">
 <div class="pimg" id="img">${ph(p, c0)}</div>
 <div>
-<h1 class="cart-itemname">${esc(p.name)}</h1>
+<h1 id="cart-itemname">${esc(p.name)}</h1>
 <p class="price">&yen;${yen(p.price)}<small>税込・送料無料</small></p>
 <p>${esc(p.lead)}</p>
 <ul class="specs">${specs.map(s => '<li>' + esc(s) + '</li>').join('')}</ul>
