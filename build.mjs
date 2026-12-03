@@ -84,7 +84,7 @@ ${imgs.length ? '<meta property="og:image" content="' + esc(imgs[0]) + '">' : ''
 <h1>${esc(p.name)}</h1>
 <p class="price">&yen;${yen(p.price)}<small>税込・送料無料</small></p>
 <p>${esc(p.lead)}</p>
-<ul>${specs.map(s => '<li>' + esc(s) + '</li>').join('')}</ul>
+<ul class="specs">${specs.map(s => '<li>' + esc(s) + '</li>').join('')}</ul>
 <p>カラー: <b id="cn">${esc(c0.name)}</b></p>
 <div class="sw" id="sw">${swatches}</div>
 <p class="color-desc" id="cd">${esc(c0.desc || '')}</p>
