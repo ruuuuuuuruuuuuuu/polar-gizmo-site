@@ -374,6 +374,12 @@ width: 36%;
 }
 
 /*-item lp-*/
+.lp-copy {
+  margin: 0 0 15px;
+  font-size: 150%;
+  color: var(--g1);
+  text-align: center;
+}
 .color-desc {
   margin: 0 0 15px;
   font-size: 90%;
