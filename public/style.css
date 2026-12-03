@@ -406,7 +406,7 @@ width: 36%;
   background: #fff;
 }
 .lp-copy {
-  font-size: 460%;
+  font-size: 640%;
   color: var(--g1);
   line-height: 1.2;
 }
@@ -433,4 +433,9 @@ width: 36%;
 }
 .lp-text + .lp-title {
   margin: 25px 0 0 !important;
+}
+@media (max-width: 700px) {
+.lp-copy {
+  font-size: 460%;
+}
 }
