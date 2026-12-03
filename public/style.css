@@ -202,7 +202,6 @@ text-decoration: none;
 font-weight: 900;
 padding: .8rem 2.4rem;
 margin: 3px;
-box-shadow: 5px 5px 0 var(--bk);
 cursor: pointer;
 }
 .btn:hover,
