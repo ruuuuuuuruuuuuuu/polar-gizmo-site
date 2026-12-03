@@ -88,8 +88,8 @@ ${imgs.length ? '<meta property="og:image" content="' + esc(imgs[0]) + '">' : ''
 <div class="sw" id="sw">${swatches}</div>
 <p class="color-desc" id="cd">${esc(c0.desc || '')}</p>
 ${buy(c0)}
-<p class="note">並行輸入品のため、メーカー保証の対象外です。返品・交換は初期不良のみ、商品到着後3日以内にご連絡ください。詳しくは<a href="guide.html">お買い物ガイド</a>と<a href="tokushoho.html">特定商取引法に基づく表記</a>をご確認ください。</p>
 <ul class="specs">${specs.map(s => '<li>' + esc(s) + '</li>').join('')}</ul>
+<p class="note">並行輸入品のため、メーカー保証の対象外です。返品・交換は初期不良のみ、商品到着後3日以内にご連絡ください。詳しくは<a href="guide.html">お買い物ガイド</a>と<a href="tokushoho.html">特定商取引法に基づく表記</a>をご確認ください。</p>
 </div>
 </section>
 ${lp ? '<section class="lp">\n' + lp + '\n</section>' : ''}
