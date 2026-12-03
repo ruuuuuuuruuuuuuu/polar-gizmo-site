@@ -123,8 +123,10 @@ color: var(--g1);
 line-height: 1.5;
 }
 main > h1 {
+  margin: 0 0 15px;
 border-bottom: 4px double var(--g1);
 padding-bottom: .3em;
+  line-height: 1.2;
 }
 h2 {
   display: block;
