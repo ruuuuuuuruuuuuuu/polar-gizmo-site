@@ -14,6 +14,11 @@ const products = JSON.parse(fs.readFileSync(PUB + '/products.json', 'utf8'));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const abs = u => (/^https?:\/\//.test(u) ? u : SITE + '/' + u.replace(/^\//, ''));
 const yen = n => Number(n).toLocaleString('ja-JP');
+// 商品ごとの紹介ページ(LP)は、リポジトリのトップにある content/商品ID.html から読み込む(なければ何も表示しない)
+const lpHtml = id => {
+  const f = path.join(path.dirname(path.resolve(PUB)), 'content', id + '.html');
+  return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
+};
 
 const ph = (p, c) => c.img
   ? '<img src="' + esc(c.img) + '" alt="' + esc(p.name + ' ' + c.name) + '">'
@@ -38,6 +43,7 @@ sw.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.
 function page(p) {
   const url = SITE + '/products/' + p.id + '/';
   const specs = p.specs || [];
+  const lp = lpHtml(p.id);
   const c0 = p.colors[0];
   const imgs = p.colors.filter(c => c.img).map(c => abs(c.img));
   const offer = { '@type': 'Offer', price: p.price, priceCurrency: 'JPY', url };
@@ -86,6 +92,7 @@ ${buy(c0)}
 <p class="note">並行輸入品のため、メーカー保証の対象外です。返品・交換は初期不良のみ、商品到着後3日以内にご連絡ください。詳しくは<a href="guide.html">お買い物ガイド</a>と<a href="tokushoho.html">特定商取引法に基づく表記</a>をご確認ください。</p>
 </div>
 </section>
+${lp ? '<section class="lp">\n' + lp + '\n</section>' : ''}
 </div>
 </main>
 <site-footer></site-footer>
