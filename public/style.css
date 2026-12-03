@@ -310,7 +310,7 @@ margin-left: .5rem;
 display: flex;
 flex-wrap: wrap;
 gap: .6rem;
-margin: .4rem 0 1.6rem;
+margin: 10px 0;
 }
 .sw button {
 width: 2.6rem;
@@ -375,6 +375,7 @@ width: 36%;
 
 /*-item lp-*/
 .color-desc {
+  margin: 0 0 15px;
   font-size: 80%;
   color: var(--g2);
 }
