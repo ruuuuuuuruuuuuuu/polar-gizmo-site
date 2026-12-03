@@ -183,7 +183,6 @@ background: #fff;
 color: var(--r2);
 border-color: var(--r2);
 outline-color: #fff;
-box-shadow: 5px 5px 0 rgba(0, 0, 0, .3);
 }
 .btn {
 display: inline-block;
@@ -437,6 +436,16 @@ width: 36%;
 }
 .lp-text + .lp-title {
   margin: 25px 0 15px !important;
+}
+.lp-colorwrap {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+.lp-colorwrap img {
+  width: calc(50% - 5px); 
+  height: auto;
+  object-fit: cover;
 }
 @media (max-width: 700px) {
 .lp-copy {
