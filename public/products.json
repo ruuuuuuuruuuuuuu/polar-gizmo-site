@@ -52,60 +52,18 @@
 {
 "id":"charmera",
 "name":"Charmera CLOT X KODAK",
-"price":9990,
+"price":8990,
 "lead":"大人気のKodak CharmeraがCLOTとコラボ",
 "specs":[
-"大人気のKodak harmeraとCLOTのコラボモデル"
+"大人気のKodak CharmeraとCLOTのコラボモデル"
 ],
 "colors":[
 {
-  "name":"ピンク",
-  "hex":"#f4a7c0",
+  "name":"ブラインドBOX",
+  "hex":"#333",
   "img":"images/item-charmeraxclot.jpg",
-  "desc":"▶ ",
-  "link":""
-},
-{
-  "name":"レッド",
-  "hex":"#c8102e",
-  "img":"",
-  "desc":"▶ ",
-  "link":""
-},
-{
-  "name":"ウッド",
-  "hex":"#b98a5a",
-  "img":"",
-  "desc":"▶ ",
-  "link":""
-},
-{
-  "name":"シルバー",
-  "hex":"#c0c4c8",
-  "img":"",
-  "desc":"▶ ",
-  "link":""
-},
-{
-  "name":"イエロー",
-  "hex":"#f2cc3a",
-  "img":"",
-  "desc":"▶ ",
-  "link":""
-},
-{
-  "name":"ブラック",
-  "hex":"#222222",
-  "img":"",
-  "desc":"▶ ",
-  "link":""
-},
-{
-  "name":"グリーン",
-  "hex":"#2f8f5b",
-  "img":"",
-  "desc":"▶ ",
-  "link":""
+  "desc":"▶ どの色柄かは開けてみてのお楽しみ",
+  "link":"https://buy.stripe.com/5kQ14mcoBbZo9xMaMsgA805"
 }
 ]
 }
